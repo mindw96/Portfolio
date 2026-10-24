@@ -115,11 +115,7 @@ h2 {
   font-weight: 600;
 }
 
-.entry-content {
-  min-width: 0;
-}
-
-.entry-content h3 {
+.entry h3 {
   margin: 0 0 8px;
   color: var(--text-strong);
   font-size: 18px;
